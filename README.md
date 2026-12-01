@@ -1,4 +1,4 @@
-<img width="552" height="276" alt="image" src="https://github.com/user-attachments/assets/44bb9475-142d-488a-a3d0-9b9980265088" /><div align="center">
+<div align="center">
   <img src="https://i.imgur.com/W8GStzV.png"  />
 </div>
 <h1 align="center">-ˋˏ もし もし! ˎˊ-</h1>
@@ -30,21 +30,10 @@
 
 <h1 align="center">-ˋˏ certifications ˎˊ-</h1>
 <div align="center">
-
-  <!-- Replace the href with your Credly badge URL, and src with the image URL -->
-  <a href="https://www.credly.com/badges/4ce54e10-4edf-445c-9e73-aa99858da070/public_url" target="_blank">
-    <img src="https://images.credly.com/size/680x680/images/1f77d707-1538-46fd-92e0-c49649da87dc/blob" alt="SAP Generative AI Developer" height="120" style="margin: 5px;">
-  </a> &nbsp;
-  <a href="https://www.credly.com/badges/4291fe49-ebdf-4dff-a042-d147c0dee106/public_url" target="_blank">
-    <img src="https://images.credly.com/size/680x680/images/a4b6c832-f3f3-46ce-88de-9405aa0fa389/blob" alt="Integration Developer" height="120" style="margin: 5px;">
-  </a> &nbsp;
-  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=846D75E7C0EB7332E53BCE4389E116CA5EFCD5E66648727B8748F01355D61915" target="_blank">
-    <img src="https://brm-workforce.oracle.com/pdf/certview/images/OCI26FNDCFA.png" alt="OCI Foundations Associate" height="120" style="margin: 5px;">
-  </a> &nbsp;
-  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=65238CE0D0B2D0181616EB1D38FEFD1B2F2C1CDAA493DB13756E66AF25774659" target="_blank">
-    <img src="https://brm-workforce.oracle.com/pdf/certview/images/OCI26CAA.png" alt="OCI Architect Associate" height="120" style="margin: 5px;">
-  </a>
-
+  <a href="https://www.credly.com/badges/4ce54e10-4edf-445c-9e73-aa99858da070/public_url" target="_blank"><img src="https://images.credly.com/size/680x680/images/1f77d707-1538-46fd-92e0-c49649da87dc/blob" alt="SAP Generative AI Developer" height="120" style="margin: 5px;"></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/4291fe49-ebdf-4dff-a042-d147c0dee106/public_url" target="_blank"><img src="https://images.credly.com/size/680x680/images/a4b6c832-f3f3-46ce-88de-9405aa0fa389/blob" alt="Integration Developer" height="120" style="margin: 5px;"></a>&nbsp;&nbsp;
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=846D75E7C0EB7332E53BCE4389E116CA5EFCD5E66648727B8748F01355D61915" target="_blank"><img src="https://i.imgur.com/NTvCnE4.png" alt="OCI Foundations Associate" height="120" style="margin: 5px;"></a>&nbsp;&nbsp;
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=65238CE0D0B2D0181616EB1D38FEFD1B2F2C1CDAA493DB13756E66AF25774659" target="_blank"><img src="https://i.imgur.com/8hKsgK0.png" alt="OCI Architect Associate" height="120" style="margin: 5px;"></a>
 </div>
 
 <br>
